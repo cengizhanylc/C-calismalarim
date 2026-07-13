@@ -1,0 +1,6 @@
+﻿  Source.c
+C:\Users\CENGİZHAN\Desktop\projelerim\c++_egitimler\Project1\Source.c(9,8): warning C4477: 'scanf' : format string '%d' requires an argument of type 'int *', but variadic argument 1 has type 'int'
+C:\Users\CENGİZHAN\Desktop\projelerim\c++_egitimler\Project1\Source.c(15,2): warning C4098: 'main': 'void' function returning a value
+C:\Users\CENGİZHAN\Desktop\projelerim\c++_egitimler\Project1\Source.c(5,16): error C2075: 'name': initialization requires a brace-enclosed initializer list
+C:\Users\CENGİZHAN\Desktop\projelerim\c++_egitimler\Project1\Source.c(7,2): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\CENGİZHAN\Desktop\projelerim\c++_egitimler\Project1\Source.c(9,2): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
